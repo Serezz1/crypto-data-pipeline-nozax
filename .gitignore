@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual Environment (jika ada)
+env/
+venv/
+.venv/
+
+# Environment / Password sensitif
+.env
+
+# VS Code settings
+.vscode/
+
+# Data mentah parquet yang tidak perlu diup ke GitHub
+data/bronze/*.parquet
